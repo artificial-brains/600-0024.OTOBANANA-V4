@@ -1,0 +1,9 @@
+requests
+bs4
+selenium
+opencv-python
+pyautogui
+sounddevice
+keyboard
+Pillow
+pynput
